@@ -20,7 +20,3 @@ page when in local archive mode.
 
 - to create new tabs
 - to know which tabs are already archived
-
-## Read and modify your data on <https://archive.is/>
-
-- to archive pages on <https://archive.is/>
