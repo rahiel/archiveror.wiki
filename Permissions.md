@@ -3,9 +3,12 @@ you will see a warning. Here a short explanation why they are needed.
 
 ## Read and change all your data on all websites you visit
 
-This is required and only used to locally save a page in MHTML format. Nothing
+This is required to locally save a page in MHTML format. Nothing
 is modified and the pages are only read when you save it yourself or bookmark a
 page when in local archive mode.
+
+In addition this permission allows the add-on to send archive requests to
+archive.is, archive.org etc.
 
 ## Read and change your bookmarks
 
