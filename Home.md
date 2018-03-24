@@ -1,4 +1,4 @@
-Welcome to the archiveror wiki!
+Welcome to the Archiveror wiki!
 
 There are some questions (with answers!) at [the issue tracker](https://github.com/rahiel/archiveror/issues?q=label%3Aquestion+is%3Aclosed).
 
