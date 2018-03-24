@@ -24,5 +24,5 @@ archive.is, archive.org etc.
 - to create new tabs
 - to know which tabs are already archived
 
-
+---
 return to [[Home]]
