@@ -24,5 +24,9 @@ archive.is, archive.org etc.
 - to create new tabs
 - to know which tabs are already archived
 
+## Store unlimited amount of client-side data
+
+To store the archive links of your bookmarks. It's unlimited so this works even if you have an enormous number of bookmarks.
+
 ---
 return to [[Home]]
